@@ -1,0 +1,10 @@
+Fly DNS 1.0, ARM64 Android release
+
+This is the source snapshot for the initial Xray-based Fly DNS APK, not the later OpenVPN/TUIC development tree. See docs/Fly-DNS.md for required tools, Gradle and SDK versions, build instructions and dependency notices. This snapshot includes the exact application revision, Xray bridge, Xray core and HEV source trees and records their pins. Dependency manifests and lock files in each tree pin secondary build dependencies. The Android release signing key is deliberately not distributed.
+
+APK package: app.flydns.android. Version 1.0 (4000001). Android 10 or later, ARM64-v8a only. Find Me 1.1 uses app.findme, so Fly DNS installs as a separate app and does not update or remove it.
+
+APK SHA-256: d3d77af4a8d50cad2016d2c44761c01f260a26d86c19751460285285068798c9
+APK signer certificate SHA-256: a0b58b4276f87907e29e5c8e3e3c4189f3629e818ebc55f4f8808c3cda7c386d
+
+The country is the dialed endpoint's country, not the exit IP's country. A feed or endpoint can go offline at any time. No connection on a network in Iran is guaranteed. Xray family and finder paths passed build and host checks. WireGuard is an experimental single-peer option. OpenVPN and TUIC are not in this APK. Android VPN and TalkBack still need device testing. The app does not auto-update itself; its launch checks report upstream information only.

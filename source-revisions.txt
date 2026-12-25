@@ -1,0 +1,8 @@
+00e805b705cbdb1bd935450e62bdf56558241e3c AndroidLibXrayLite
+74a76b9eca60f34b72f333f8664d353a0c9adf20 hev-socks5-tunnel
+d9c3901151692cd890f4a441f84d7c9cdb84540a hev-socks5-tunnel/src/core
+9d9ecaeda89b063111def23cce37c4737a5c177d hev-socks5-tunnel/third-part/hev-task-system
+8115cd6150ab32500db3d4d8bd8ad7ec6648534c hev-socks5-tunnel/third-part/lwip
+0c82efd10dc67b9e7f159d2c7f5d1dc3c1b5bc11 hev-socks5-tunnel/third-part/yaml
+680a216e9669c8c602147ffe002e51962ee86fdd  Fly-DNS
+cb0b20ee851d7fd68a903756b0c6ae3cd6486349  native-source/Xray-core
